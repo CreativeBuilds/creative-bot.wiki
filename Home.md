@@ -1,3 +1,3 @@
 Welcome to the dlive-chat-bot wiki!
 
-* [Custom Command Variables](test.com)
+* [Custom Command Variables](https://github.com/CreativeBuilds/dlive-chat-bot/wiki/Custom-Commands)
