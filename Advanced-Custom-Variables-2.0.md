@@ -9,5 +9,5 @@ To do so you must have eval on, this is how you interact with the code.
 ***
 ## Functions
 | name | inputs | returns | 
-|--|--|
+|--|--|--|
 | GetUserById | username: the blockchain id of the user | Promise<User object> |
